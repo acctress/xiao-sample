@@ -16,7 +16,7 @@ set_property(GLOBAL PROPERTY USE_FOLDERS ON)
 include(FetchContent)
 FetchContent_Declare(xiao
     GIT_REPOSITORY https://github.com/acctress/xiao.git
-    GIT_TAG        v0.2.0
+    GIT_TAG        v0.2.1
     GIT_SHALLOW    TRUE
 )
 FetchContent_MakeAvailable(xiao)
